@@ -1,18 +1,18 @@
 # Northstar Solutions – Incident Response Plan
 
-**Document type:** Security incident response plan  
+**Document type:** Organisational incident response plan  
 **Organisation:** Northstar Solutions (fictional)  
 **Organisation profile:** Small technology company, approximately 50 employees  
-**Status:** Portfolio exercise / draft for learning  
-**Version:** 1.0
+**Version:** 1.0  
+**Status:** Portfolio document / illustrative draft
 
-> **Document control:** This is a simulated plan created for a cybersecurity portfolio. It is not an approved operational policy. A real organisation must adapt it to its systems, contracts, regulatory obligations, personnel and decision-making authority.
+> **Document purpose:** This is a standalone example of an organisational incident response plan. It is designed to demonstrate how an organisation can prepare for and manage security incidents. It is not an approved operational policy. A real organisation must adapt it to its systems, contracts, regulatory obligations, personnel and decision-making authority.
 
 ## 1. Purpose
 
 This plan establishes a consistent approach for identifying, reporting, assessing, containing, eradicating and recovering from information security incidents affecting Northstar Solutions. A documented response helps reduce disruption and potential harm, supports timely decisions, preserves useful evidence and clarifies who is responsible for each action.
 
-The plan recognises that incident response is not simply a technical fix. Actions must also consider business continuity, staff and customer communications, evidence preservation, privacy and legal obligations.
+Incident response is not simply a technical fix. Actions must also consider business continuity, staff and customer communications, evidence preservation, privacy and legal obligations.
 
 ## 2. Scope
 
@@ -227,13 +227,3 @@ The Incident Manager should review this plan at least annually and after signifi
 - [ ] Record all decisions, actions, owners and timestamps.
 - [ ] Confirm eradication and recovery checks.
 - [ ] Complete a post-incident review and track improvements.
-
-## Appendix B – Practical case study: INC-001
-
-This repository includes a fictional Splunk investigation involving repeated failed logons, a subsequent successful logon for one account from an unfamiliar device, and events referencing a Finance share and payroll spreadsheet.
-
-The simulated evidence supports a **High provisional severity** because of suspected account compromise and potential access to sensitive payroll information. The dataset does not prove data theft, exfiltration, the identity of an attacker, MFA bypass or continued access.
-
-The address `198.51.100.23` is in the TEST-NET-2 documentation range and is used only as a simulated source in this exercise. It must not be represented as a real malicious IP or blocked in a real environment on the basis of this exercise.
-
-See the `incident-investigation/` folder for the scenario, timeline, findings and SPL searches.
